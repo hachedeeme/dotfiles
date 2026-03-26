@@ -1,0 +1,27 @@
+{
+  "bootstrapped": true,
+  "in_process_packages":
+  [
+  ],
+  "installed_packages":
+  [
+    "Dockerfile Syntax Highlighting",
+    "HTML-CSS-JS Prettify",
+    "JsFormat",
+    "Kotlin",
+    "Logstash Syntax Highlighting",
+    "Markdown Extended",
+    "MarkdownPreview",
+    "Package Control",
+    "Pretty JSON",
+    "React Templates",
+    "SublimePrettyJson",
+    "Super Calculator",
+    "Vue",
+    "Vuejs Snippets",
+  ],
+"repositories":
+  [
+    "https://github.com/dzhibas/SublimePrettyJson.git"
+  ],
+}

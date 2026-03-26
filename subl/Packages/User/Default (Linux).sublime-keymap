@@ -1,0 +1,5 @@
+[
+  { "keys": ["ctrl+shift+c"], "command": "toggle_comment", "args": { "block": false } },
+  { "keys": ["ctrl+alt+down"], "command": "duplicate_line" },
+  { "keys": ["ctrl+alt+j"], "command": "js_format" }
+]
